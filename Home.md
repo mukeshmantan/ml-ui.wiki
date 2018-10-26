@@ -1,0 +1,15 @@
+**Running Connector Cooler Docker**
+
+docker run --name connector-cooler -d -p 0.0.0.0:9001:3330 -v /Users/liule/att/lei-connector-cooler/test:/Users/liule/att/lei-connector-cooler/test 10.138.0.4:8001/connector-cooler_db72eef0-88e8-4541-ac9c-54e77794bfdc:13
+
+**Running UI in Background**
+
+nohup python3 web.py &
+
+**Testing Connector Cooler**
+
+curl -X POST http://0.0.0.0:8081/connector-cooler --header 'Content-Type: application/json' --header 'Accept: application/json' -d  '{ "Image": "https://s3.amazonaws.com/acumos.iot.att/RB_camera_1_2018-09-19_1153.jpg" , "iccid" :123}'
+
+
+
+
