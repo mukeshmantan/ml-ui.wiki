@@ -22,7 +22,9 @@ fuser 8001/tcp
 
 fuser -k 9000/tcp
 
+**Docker Tomcat**
 
+docker run -it --rm -p 8888:8080  -d -v $(pwd)/webapps:/path/to/tomcat/webapps  tomcat:latest
 
 
 
