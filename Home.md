@@ -26,5 +26,7 @@ fuser -k 9000/tcp
 
 docker run -it --rm -p 8888:8080  -d -v $(pwd)/webapps:/path/to/tomcat/webapps  tomcat:latest
 
+**SCP Commands**
 
+scp -r  cognitaopr@cognita-dev1-vm01-core:/home/cognitaopr/public_html/* /home/cognitaopr/simplehttp-server
 
