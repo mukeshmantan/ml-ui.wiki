@@ -14,6 +14,15 @@ curl -X POST http://0.0.0.0:8081/connector-cooler --header 'Content-Type: applic
 
 docker load -i connector-cooler_db72eef0-88e8-4541-ac9c-54e77794bfdc_13.tar
 
+**Check Running Port** 
+
+fuser 8001/tcp
+
+**Kill a Port** 
+
+fuser -k 9000/tcp
+
+
 
 
 
