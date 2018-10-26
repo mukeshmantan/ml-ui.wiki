@@ -10,6 +10,10 @@ nohup python3 web.py &
 
 curl -X POST http://0.0.0.0:8081/connector-cooler --header 'Content-Type: application/json' --header 'Accept: application/json' -d  '{ "Image": "https://s3.amazonaws.com/acumos.iot.att/RB_camera_1_2018-09-19_1153.jpg" , "iccid" :123}'
 
+**Load a Docker Tar File**
+
+docker load -i connector-cooler_db72eef0-88e8-4541-ac9c-54e77794bfdc_13.tar
+
 
 
 
